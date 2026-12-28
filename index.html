@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b0d16">
+<meta name="description" content="Server DJ brings queues, saved playlists, playback controls and three companion music bots to Discord voice channels. Explore features and commands.">
+<title>Server DJ — Your server. Your sound.</title>
+<link rel="stylesheet" href="styles.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<header class="header">
+  <div class="shell nav">
+    <a class="brand" href="#home" aria-label="Server DJ home"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span>SERVER<span class="brand-accent"> DJ</span></span></a>
+    <button class="menu-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav-links">Menu</button>
+    <nav id="nav-links" aria-label="Main navigation">
+      <a href="#features">Features</a><a href="#bots">Bots</a><a href="#commands">Commands</a><a href="#faq">FAQ</a>
+    </nav>
+    <a href="#bots" class="button nav-cta">Explore the bots</a>
+  </div>
+</header>
+<main id="home">
+  <section class="hero shell" aria-labelledby="hero-title">
+    <div class="hero-art" role="img" aria-label="Three overlapping Server DJ banners: purple and blue Server DJ, green Server DJ 2, and fiery orange Server DJ 3.">
+      <div class="hero-banner-stack" aria-hidden="true">
+        <img class="hero-banner hero-banner-1" src="assets/dj1-banner.webp" alt="" width="1400" height="495">
+        <img class="hero-banner hero-banner-2" src="assets/dj2-banner.webp" alt="" width="1400" height="494">
+        <img class="hero-banner hero-banner-3" src="assets/dj3-banner.webp" alt="" width="1400" height="788">
+      </div>
+    </div>
+    <div class="hero-shade"></div>
+    <div class="hero-copy">
+      <p class="eyebrow"><span class="signal"></span> MUSIC FOR DISCORD</p>
+      <h1 id="hero-title">Your server.<br>Your <span>sound.</span></h1>
+      <p class="hero-desc">Bring your community together in voice chat. Build a queue, save your favorite playlists, and take control of the sound with Server DJ.</p>
+      <div class="hero-actions"><a class="button primary" href="#bots">Meet Server DJ</a><a class="button secondary" href="#commands">Browse commands</a></div>
+      <div class="hero-meta"><span>Three companion bots</span><span class="meta-dot"></span><span>Cloud hosted</span><span class="meta-dot"></span><span>Version 1.4.2</span></div>
+    </div>
+  </section>
+  <section class="quick-strip shell" aria-label="Three steps to start">
+    <div><span class="step-icon">01</span><div><strong>Join a voice channel</strong><p>Choose where your community listens.</p></div></div>
+    <div><span class="step-icon">02</span><div><strong>Start the DJ</strong><p>Use <code>!join</code> or <code>!play</code> with authorized audio.</p></div></div>
+    <div><span class="step-icon">03</span><div><strong>Make it yours</strong><p>Queue, loop, shuffle, and save playlists.</p></div></div>
+  </section>
+
+  <section id="features" class="section shell">
+    <div class="section-heading"><div><p class="eyebrow">BUILT FOR THE VOICE CHANNEL</p><h2>More than a play button.</h2></div><p>Manage a shared listening session without leaving Discord.</p></div>
+    <div class="features-grid">
+      <article class="feature featured">
+        <div class="feature-text"><span class="feature-tag">PLAYBACK</span><h3>You're in the booth.</h3><p>Control playback, skip, seek, adjust volume, and rearrange the queue. Interactive player controls keep the session within reach.</p></div>
+        <div class="player-demo" aria-label="Illustrative player interface, no audio playback">
+          <div class="demo-top"><span class="demo-tag"><i></i> PLAYER PREVIEW</span><span>00:42 / 03:20</span></div>
+          <div class="demo-track"><span class="demo-cover"><b></b><b></b><b></b><b></b><b></b></span><div><strong>Your audio session</strong><small>Illustrative playback controls</small></div></div>
+          <div class="demo-progress"><span></span></div>
+          <div class="demo-controls" aria-hidden="true"><span>Shuffle</span><span>‹‹</span><span class="demo-play">Ⅱ</span><span>››</span><span>Loop</span></div>
+        </div>
+      </article>
+      <article class="feature"><span class="feature-tag">PLAYLISTS</span><h3>Save the vibe.</h3><p>Create up to three personal playlists, load them later, reorder songs, and share a playlist with another listener.</p><div class="mini-list" aria-hidden="true"><span><i></i> Late night</span><span><i></i> Party mix</span><span><i></i> Listening session</span></div></article>
+      <article class="feature"><span class="feature-tag">SOUND</span><h3>Tune the room.</h3><p>Adjust volume, bass boost, equalizer presets, normalization, and playback speed to fit the session.</p><div class="equalizer" aria-hidden="true"><i style="--h:25%"></i><i style="--h:55%"></i><i style="--h:88%"></i><i style="--h:44%"></i><i style="--h:70%"></i><i style="--h:34%"></i><i style="--h:57%"></i><i style="--h:95%"></i><i style="--h:46%"></i><i style="--h:23%"></i><i style="--h:65%"></i><i style="--h:38%"></i></div></article>
+      <article class="feature"><span class="feature-tag">HISTORY</span><h3>Rediscover the session.</h3><p>Look up previously played tracks, explore listening statistics, and find favorites from your listening history.</p><div class="history-preview" aria-hidden="true"><span><i></i> Recent playback</span><span><i></i> Listening stats</span><span><i></i> Top tracks</span></div></article>
+      <article class="feature"><span class="feature-tag">FLEET</span><h3>More room to listen.</h3><p>Three companion bots can serve different voice channels. When a DJ is occupied, an available companion can handle a new session.</p><div class="fleet-preview" aria-hidden="true"><span class="fleet-circle violet">DJ</span><span class="fleet-circle teal">DJ2</span><span class="fleet-circle amber">DJ3</span></div></article>
+    </div>
+  </section>
+
+  <section id="bots" class="section shell">
+    <div class="section-heading"><div><p class="eyebrow">THE SERVER DJ FLEET</p><h2>Meet your DJs.</h2></div><p>One familiar set of commands, three individually identifiable bots.</p></div>
+    <p class="invite-notice" id="invite-notice">Choose a DJ to install on your server. Discord will ask you to select a server and authorize the bot.</p>
+    <div class="bots-grid" id="bot-list">
+      <article class="bot bot-purple"><div class="bot-avatar"><span>DJ</span><div class="avatar-wave"><i></i><i></i><i></i><i></i><i></i></div></div><h3>Server DJ</h3><p>Primary music bot for your first listening session.</p><a class="button invite-button" href="https://discord.com/oauth2/authorize?client_id=1574495566833131602" target="_blank" rel="noopener noreferrer" aria-label="Add Server DJ to Discord">Add to Discord</a></article>
+      <article class="bot bot-teal"><div class="bot-avatar"><span>DJ<span class="bot-number">2</span></span><div class="avatar-wave"><i></i><i></i><i></i><i></i><i></i></div></div><h3>Server DJ 2</h3><p>Companion bot for another voice channel or session.</p><a class="button invite-button" href="https://discord.com/oauth2/authorize?client_id=1575212520808120436" target="_blank" rel="noopener noreferrer" aria-label="Add Server DJ 2 to Discord">Add to Discord</a></article>
+      <article class="bot bot-amber"><div class="bot-avatar"><span>DJ<span class="bot-number">3</span></span><div class="avatar-wave"><i></i><i></i><i></i><i></i><i></i></div></div><h3>Server DJ 3</h3><p>Third companion to keep more communities listening.</p><a class="button invite-button" href="https://discord.com/oauth2/authorize?client_id=1575212590269988874" target="_blank" rel="noopener noreferrer" aria-label="Add Server DJ 3 to Discord">Add to Discord</a></article>
+    </div>
+    <p class="section-note">Each bot handles one voice channel per Discord server at a time. Capacity depends on demand and available hosting resources.</p>
+  </section>
+
+  <section id="commands" class="section shell commands-section">
+    <div class="section-heading"><div><p class="eyebrow">COMMAND GUIDE</p><h2>Find your next command.</h2></div><p>Search the guide or select a category. Copy a command and use it in Discord.</p></div>
+    <div class="command-panel">
+      <div class="command-tools">
+        <label class="search-wrap"><span aria-hidden="true">⌕</span><input id="command-search" type="search" placeholder="Search commands or descriptions" aria-label="Search commands"></label>
+        <div class="filters" id="filters" aria-label="Filter commands"></div>
+      </div>
+      <div class="command-header"><span>Command</span><span>What it does</span><span></span></div>
+      <div id="command-list" aria-live="polite"></div>
+      <div class="command-footer"><span id="command-count"></span><button class="text-button" id="show-more" type="button">Show all commands</button></div>
+    </div>
+    <p class="section-note">Examples use the default <code>!</code> prefix. Join the same voice channel as the active bot to control playback. Use only audio you're authorized to share.</p>
+  </section>
+
+  <section id="faq" class="section shell faq-section">
+    <div class="section-heading"><div><p class="eyebrow">GOOD TO KNOW</p><h2>Frequently asked questions.</h2></div></div>
+    <div class="faq-list">
+      <details><summary>Do I need to invite all three bots?</summary><p>No. Start with Server DJ, and add its companions when your community needs additional simultaneous voice sessions. Each instance has the same core commands.</p></details>
+      <details><summary>How do I add a bot to my server?</summary><p>Choose your DJ above, select Add to Discord, then select your server and review the requested permissions in Discord. You need permission to manage the server. Once the bot is added, join a voice channel and use <code>!join</code>.</p></details>
+      <details><summary>How do I save and load a playlist?</summary><p>Use <code>!playlist save &lt;name&gt;</code> to save a playlist, <code>!playlist list</code> to view saved playlists, and <code>!playlist load &lt;name&gt;</code> to bring one back. Server DJ supports three saved playlists per user.</p></details>
+      <details><summary>Can I use the same commands in every server?</summary><p>Use the default prefix <code>!</code>. Some commands depend on permissions and being in the same voice channel as the bot. <code>!help</code> lists the available commands.</p></details>
+      <details><summary>Is this website the creator dashboard?</summary><p>No. The public website provides information and official invitation links only. Private bot management remains separate and is not accessible through this site.</p></details>
+    </div>
+  </section>
+  <section class="bottom-cta shell"><div><h2>Make your voice channel the listening room.</h2><p>Explore the fleet and keep the command guide handy for your next session.</p></div><a class="button primary" href="#bots">Explore the bots</a></section>
+</main>
+<footer class="shell footer"><a class="brand" href="#home"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span>SERVER<span class="brand-accent"> DJ</span></span></a><p>Independent Discord music project by NVusFrost. Not affiliated with Discord.</p><a href="#commands">Command guide</a></footer>
+<div class="toast" role="status" aria-live="polite" id="toast"></div>
+</body>
+</html>
