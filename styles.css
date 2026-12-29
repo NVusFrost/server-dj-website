@@ -30,3 +30,11 @@
 .support-button{gap:18px;min-height:52px;padding:14px 24px;white-space:nowrap}
 .support-action small{color:var(--muted);font-size:.8rem}
 @media(max-width:680px){.support-card{grid-template-columns:1fr;gap:22px;padding:25px}.support-action{align-items:stretch}.support-action small{text-align:center}}
+
+/* Official Discord support navigation and community card. */
+.nav .community-nav-link{display:none}
+.community-nav-cta{white-space:nowrap}
+.community-card{background:radial-gradient(ellipse at 100% 0%,#343c8c55,transparent 68%),linear-gradient(120deg,#181d35,#121623 65%);border-color:#6975db55}
+.community-card .support-copy h2 span{color:#b8b8ff}
+@media(max-width:850px){.nav .community-nav-cta{display:none}.nav .community-nav-link{display:inline-flex}.nav nav{gap:12px}}
+@media(max-width:680px){.nav nav{gap:0}.nav .community-nav-link{display:block}}
