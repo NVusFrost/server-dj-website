@@ -1,0 +1,37 @@
+SERVER DJ — TOP.GG SUBMISSION COPY
+Submit primary Server DJ only (the companions use similar code/features).
+Submission: https://top.gg/bot/new
+Application ID: 1574495566833131602
+Prefix: !
+Category / tags (use available options): Music, Utility, Entertainment
+Library: discord.py (Python)
+Language: English
+Official website: https://nvusfrost.github.io/server-dj-website/
+Support server: https://discord.gg/cQYpT7jRfE
+Invite: https://discord.com/oauth2/authorize?client_id=1574495566833131602
+Privacy: https://nvusfrost.github.io/server-dj-website/privacy.html
+Terms: https://nvusfrost.github.io/server-dj-website/terms.html
+
+SHORT DESCRIPTION
+Free Discord music controls, saved playlists, interactive player and three companion DJs for your community's voice channels.
+
+LONG DESCRIPTION
+# Your server. Your sound.
+
+Server DJ brings music controls to Discord voice channels. Invite the primary DJ to get started, then add Server DJ 2 or Server DJ 3 from our official website if your community needs another session.
+
+## Features
+- Interactive player, queues, skip, pause, shuffle and loop.
+- Personal playlists and playback history.
+- Volume and audio controls.
+- Three companion bots, cloud hosting and an official support community.
+- Core access is free; contributions are optional.
+
+## Start listening
+Join a voice channel, type !join, then use !play with audio you are authorized to share.
+Type !help for the available commands or !player for the playback panel.
+
+Website: https://nvusfrost.github.io/server-dj-website/
+Support: https://discord.gg/cQYpT7jRfE
+
+Reviewer notes: Invite the primary bot to a test server, join voice, use !help and !join, then test a permitted audio source. Companion invite links are on the website. Do not submit companions separately.

@@ -1,0 +1,52 @@
+SERVER DJ PUBLIC LAUNCH — 5 STEPS
+
+1. WEBSITE: Upload all six files in the separate website update ZIP to the root of
+   NVusFrost/server-dj-website (main), keeping existing assets and app.js.
+   Review the legal drafts first: confirm actual retention, how staff receive
+   private deletion/access requests, and data security including encryption at
+   rest/backup access. No automated complete-data deletion feature is claimed.
+   Confirm dates and language before publication. This is not legal advice.
+   Verify /privacy.html and /terms.html and all bot/support/Ko-fi links.
+
+2. TOP.GG: Sign into https://top.gg/bot/new, select Discord Bot and use
+   TopGG-Listing.txt. Submit only the primary DJ. Keep it online for reviewers.
+   Confirm its invitation works for a new server without administrator access.
+   Review and accept the platform's current listing terms.
+
+3. DISCORD: For each of the three applications, visit
+   https://discord.com/developers/applications -> General Information /
+   App Verification / Discovery. Connect the same public Privacy Policy and
+   Terms URLs, confirm public guild install, permissions and app description.
+   Account owner completes any identity verification request directly in
+   Discord/Stripe. Approval is not automatic. For App Discovery, enable it once
+   eligible and verified. At 10,000 accessible unique users, review Discord's
+   current privileged-intent application requirements for Message Content.
+   Verification and privileged-intent review are separate.
+
+4. STATUS: Create a new fine-grained GitHub PAT:
+   https://github.com/settings/personal-access-tokens/new
+   Resource owner: NVusFrost; Only select repositories: server-dj-website;
+   Repository permissions: Contents Read and write; use a short expiration.
+   No access to the private Server-DJ repo. Never put this token in chat or in
+   public files. Transfer only the status script, unit installer and tests to
+   the Ubuntu VM and run install-public-status.sh as ubuntu. This publishes
+   aggregate JSON only, every ~15 minutes. GitHub Pages deployment may lag.
+   When stale (>45 minutes) the website displays unknown, not false offline.
+   To disable: sudo systemctl disable --now server-dj-public-status.timer
+   Token stays in ~/.config/server-dj-public-status/github-token (mode 600);
+   revoke it on GitHub and remove that file when no longer needed.
+   Do not expose the private dashboard port or upload raw status output.
+   If setup stops after saving a token, check the reported error before
+   proceeding; it deliberately refuses to overwrite a previous setup.
+
+5. PROMOTION: Use the sample posts in Promotion.txt; share only where permitted.
+   Do not spam servers, members or direct messages. No claims of popularity
+   or guaranteed uptime. Ask early testers for feedback.
+
+Official sources:
+https://support.top.gg/hc/en-us/articles/23135162935708-How-to-Add-Your-Bot
+https://support.top.gg/hc/en-us/articles/23146912808988-Discord-Bot-Guidelines
+https://support-dev.discord.com/hc/en-us/articles/23926564536471-How-Do-I-Get-My-App-Verified
+https://support-dev.discord.com/hc/en-us/articles/9489299950487-App-Discovery-Content-Requirements-Policy
+https://support-dev.discord.com/hc/en-us/articles/6205754771351-How-do-I-get-Privileged-Intents-for-my-bot
+https://support-dev.discord.com/hc/en-us/articles/8562894815383-Discord-Developer-Terms-of-Service

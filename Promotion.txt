@@ -1,0 +1,18 @@
+DISCORD ANNOUNCEMENT
+Server DJ is now open to new communities!
+Bring music controls, queues, saved playlists and an interactive player to your voice channels. Three companion DJs are available for different sessions; core access is free.
+Try it: https://nvusfrost.github.io/server-dj-website/
+Support and suggestions: https://discord.gg/cQYpT7jRfE
+Use audio you are authorized to share.
+
+REDDIT / COMMUNITY POST
+Title: I built a free Discord music bot with three companion DJs — looking for feedback
+I've been working on Server DJ, a cloud-hosted Discord voice-channel bot project.
+It includes queue management, playback controls, saved playlists, and an interactive player. DJ 2 and DJ 3 are companions for extra voice sessions.
+I'm opening it to more communities and would love reports on usability and reliability.
+Website: https://nvusfrost.github.io/server-dj-website/
+Official support: https://discord.gg/cQYpT7jRfE
+Core features are free. Only post this in communities that allow project promotion.
+
+SHORT VIDEO SCRIPT (15–20 seconds, use silent screen capture or your own authorized audio)
+"Meet Server DJ. Three companion DJs, one familiar set of commands. Join voice, type !play with authorized audio, then open !player to control the session. Save your playlists, build your queue, and keep the community listening. Free to add — link in bio."

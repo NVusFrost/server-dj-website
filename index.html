@@ -8,6 +8,7 @@
 <title>Server DJ — Your server. Your sound.</title>
 <link rel="stylesheet" href="styles.css">
 <script src="app.js" defer></script>
+<script src="status.js" defer></script>
 </head>
 <body>
 <header class="header">
@@ -74,6 +75,15 @@
     <p class="section-note">Each bot handles one voice channel per Discord server at a time. Capacity depends on demand and available hosting resources.</p>
   </section>
 
+  <section id="status" class="section shell" aria-labelledby="status-title">
+    <div class="section-heading"><div><h2 id="status-title">Fleet status.</h2></div><p>Public health and installation counts, refreshed periodically.</p></div>
+    <div class="public-status-grid" id="public-status" aria-live="polite">
+      <article class="public-status-card"><h3>Server DJ</h3><p data-state="1">Awaiting status</p><p data-count="1">Servers: —</p></article>
+      <article class="public-status-card"><h3>Server DJ 2</h3><p data-state="2">Awaiting status</p><p data-count="2">Servers: —</p></article>
+      <article class="public-status-card"><h3>Server DJ 3</h3><p data-state="3">Awaiting status</p><p data-count="3">Servers: —</p></article>
+    </div>
+    <div class="public-status-summary"><strong id="unique-servers">Unique servers: —</strong><span id="status-updated">Status publisher not yet connected.</span></div>
+  </section>
   <section id="commands" class="section shell commands-section">
     <div class="section-heading"><div><p class="eyebrow">COMMAND GUIDE</p><h2>Find your next command.</h2></div><p>Search the guide or select a category. Copy a command and use it in Discord.</p></div>
     <div class="command-panel">
@@ -95,7 +105,7 @@
       <details><summary>How do I add a bot to my server?</summary><p>Choose your DJ above, select Add to Discord, then select your server and review the requested permissions in Discord. You need permission to manage the server. Once the bot is added, join a voice channel and use <code>!join</code>.</p></details>
       <details><summary>How do I save and load a playlist?</summary><p>Use <code>!playlist save &lt;name&gt;</code> to save a playlist, <code>!playlist list</code> to view saved playlists, and <code>!playlist load &lt;name&gt;</code> to bring one back. Server DJ supports three saved playlists per user.</p></details>
       <details><summary>Can I use the same commands in every server?</summary><p>Use the default prefix <code>!</code>. Some commands depend on permissions and being in the same voice channel as the bot. <code>!help</code> lists the available commands.</p></details>
-      <details><summary>Is this website the creator dashboard?</summary><p>No. The public website provides information and official invitation links only. Private bot management remains separate and is not accessible through this site.</p></details>
+      <details><summary>Is this website the creator dashboard?</summary><p>No. The public website provides information, aggregate service status, and official invitation links. Private bot management remains separate and is not accessible through this site.</p></details>
     </div>
   </section>
   <section id="community" class="section shell" aria-labelledby="community-title">
@@ -125,7 +135,7 @@
   </section>
   <section class="bottom-cta shell"><div><h2>Make your voice channel the listening room.</h2><p>Explore the fleet and keep the command guide handy for your next session.</p></div><a class="button primary" href="#bots">Explore the bots</a></section>
 </main>
-<footer class="shell footer"><a class="brand" href="#home"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span>SERVER<span class="brand-accent"> DJ</span></span></a><p>Independent Discord music project by NVusFrost. Not affiliated with Discord.</p><a href="#commands">Command guide</a></footer>
+<footer class="shell footer"><a class="brand" href="#home"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span>SERVER<span class="brand-accent"> DJ</span></span></a><p>Independent Discord music project by NVusFrost. Not affiliated with Discord.</p><div class="footer-links"><a href="#commands">Command guide</a><a href="#status">Status</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></div></footer>
 <div class="toast" role="status" aria-live="polite" id="toast"></div>
 </body>
 </html>
